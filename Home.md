@@ -39,3 +39,10 @@ mod.size
 mod.base
 mod.path
 ```
+
+# Notes
+
+https://github.com/Th4nat0s/Chall_Tools/blob/master/malwares/unpack_runpe.py
+
+- Debug.Run didn't work from breakpoint
+- DbgStringAt didn't work as expected
