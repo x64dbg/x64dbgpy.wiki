@@ -10,7 +10,7 @@
 - full pip support.
 - implement a virtual python environment
 
-## Could not import x64dbgpy.
+## Could not import x64dbgpy
 
 Possible reasons:
 
