@@ -10,6 +10,14 @@
 - full pip support.
 - implement a virtual python environment
 
+## Could not import x64dbgpy.
+
+Possible reasons:
+
+- Missing Microsoft Visual C++ 2008 Redistributable ([x86](https://www.microsoft.com/en-us/download/details.aspx?id=29), [x64](https://www.microsoft.com/en-us/download/details.aspx?id=15336)).
+- You didn't copy the `x64dbgpy` directory with the plugin files.
+- You are somehow using the wrong architecture python home. For x32dbg use python32, for x64dbg use python64.
+
 ## Comments
 
 - We can use a `system` command to call `system pip install whatever`
